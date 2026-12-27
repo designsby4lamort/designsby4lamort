@@ -23,14 +23,13 @@
 <br>
 
 <b>VAMPIRE-SPAWN</b> is PonyTowns Astarion!
-
 <br><br>
-
 <b>VAMPIRE-SPAWN</b> is Astarion's (Baldurs Gate 3) yumeshipper.
 
 <br><br>
 
-It's truly appreciated to be recognized in this way. Thank you for the nomination and for these titles.
+"It's truly appreciated to be recognized in this way.
+Thank you for the nomination and for these titles."
 
 <br><br>
 
