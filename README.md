@@ -13,7 +13,38 @@
 
 
 
+<div align="center">
 
+<details>
+<summary>
+  <img src="https://img.shields.io/badge/TITLES%20%26%20RECOGNITION-b69899?style=for-the-badge&labelColor=b69899&color=b69899" alt="Titles & Recognition">
+</summary>
+
+<br>
+
+<b>BALDURSGATE-3</b> is PonyTowns Astarion!
+
+<br><br>
+
+<b>VAMPIRE-SPAWN</b> is Astarion's (Baldurs Gate 3) yumeshipper.
+
+<br><br>
+
+<a href="https://github.com/pt-hall-of-media">
+  <img src="https://img.shields.io/badge/VIEW%20PT%20HALL%20OF%20MEDIA-b69899?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=b69899&color=b69899" alt="PT Hall of Media">
+</a>
+
+<br><br>
+
+<a href="https://github.com/pt-everypony">
+  <img src="https://img.shields.io/badge/VIEW%20PT%20EVERYPONY-b69899?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=b69899&color=b69899" alt="PT Everypony">
+</a>
+
+<br><br>
+
+</details>
+
+</div>
 
 
 
