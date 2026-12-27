@@ -30,14 +30,17 @@
 
 <br><br>
 
-<a href="https://github.com/pt-hall-of-media">
-  <img src="https://img.shields.io/badge/VIEW%20PT%20HALL%20OF%20MEDIA-b69899?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=b69899&color=b69899" alt="PT Hall of Media">
-</a>
+It's truly appreciated to be recognized in this way. Thank you for the nomination and for these titles.
 
 <br><br>
 
+<a href="https://github.com/pt-hall-of-media">
+  <img src="https://img.shields.io/badge/VISIT%20HALL%20OF%20MEDIA-b69899?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Visit Hall of Media">
+</a>
+
+
 <a href="https://github.com/pt-everypony">
-  <img src="https://img.shields.io/badge/VIEW%20PT%20EVERYPONY-b69899?style=for-the-badge&logo=github&logoColor=FFFFFF&labelColor=b69899&color=b69899" alt="PT Everypony">
+  <img src="https://img.shields.io/badge/VISIT%20PONYCHIEMENTS-b69899?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Visit Ponychievements">
 </a>
 
 <br><br>
