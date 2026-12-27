@@ -9,6 +9,55 @@
 
 
 
+<div align="center">
+
+<details>
+<summary>
+  <img src="https://img.shields.io/badge/TITLES%20%26%20RECOGNITION-B69899?style=for-the-badge&labelColor=B69899&color=B69899" alt="Titles & Recognition">
+</summary>
+
+<br>
+
+Recognized as a <b>well-known player</b><br>
+and honored with the title <b>Ponytown's Dracula</b>.
+
+<br><br>
+
+Thank you for the nomination and for granting me these titles.<br>
+I truly appreciate the recognition.
+
+<br><br>
+
+<a href="https://github.com/ponychievements">
+  <img src="https://img.shields.io/badge/VIEW%20PONYCHIEVEMENTS-B69899?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="View Ponychievements">
+</a>
+
+<br><br>
+
+</details>
+
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
