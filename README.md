@@ -92,7 +92,11 @@ Thank you for the nomination and for these titles."
 </table>
 
 
-
+<p align="center">
+  <a href="https://github.com/kittinan/spotify-github-profile">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=t2w36kx9n55y282zqg8t91fog&cover_image=true&theme=spotify-embed&show_offline=false&background_color=b69899&interchange=false&profanity=false&hide_remaster=false&mode=light&bar_color=b69899&bar_color_cover=true">
+  </a>
+</p>
  
 <p align="center">
  <img width="1500" height="388" alt="testtesttest" src="https://github.com/user-attachments/assets/f39617ef-27c4-42c2-8f18-5cb2cd7a4d9e" />
