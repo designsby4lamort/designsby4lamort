@@ -22,7 +22,7 @@
 
 <br>
 
-<b>BALDURSGATE-3</b> is PonyTowns Astarion!
+<b>VAMPIRE-SPAWN-3</b> is PonyTowns Astarion!
 
 <br><br>
 
