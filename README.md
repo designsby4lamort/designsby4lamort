@@ -35,12 +35,9 @@ It's truly appreciated to be recognized in this way. Thank you for the nominatio
 <br><br>
 
 <a href="https://github.com/pt-hall-of-media">
-  <img src="https://img.shields.io/badge/VISIT%20HALL%20OF%20MEDIA-b69899?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Visit Hall of Media">
-</a>
-
-
-<a href="https://github.com/pt-everypony">
-  <img src="https://img.shields.io/badge/VISIT%20PONYCHIEMENTS-b69899?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="Visit Ponychievements">
+  <img src="https://img.shields.io/badge/VIEW%20PONYCHIEVEMENTS-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="View Ponychievements">
+</a><a href="https://github.com/pt-everypony">
+  <img src="https://img.shields.io/badge/VIEW%20PONYCHIEVEMENTS-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" alt="View Ponychievements">
 </a>
 
 <br><br>
