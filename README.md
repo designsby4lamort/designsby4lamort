@@ -4,11 +4,37 @@
   <img src="https://komarev.com/ghpvc/?username=BALDURSGATE-3&label=𑣲&color=0f100f&style=flat" alt="Profile Views" />
 </p>
 
-<p align="center">
-<img width="269" height="39" alt="Screenshot 2026-10-27 203749" src="https://github.com/user-attachments/assets/805841b3-d157-4cb9-831a-9ca44fd349c4" />
 
-<p align="center">
-<img width="375" height="30" alt="Screenshot 2026-10-28 220133" src="https://github.com/user-attachments/assets/76c8b159-e262-4984-a577-97859be03b94" />
+<div align="center">
+
+<details>
+<summary>
+  <img src="https://img.shields.io/badge/TITLES%20%26%20RECOGNITION-917782?style=for-the-badge&labelColor=917782&color=917782&logoColor=D6DACF" alt="Titles & Recognition">
+</summary>
+
+<br>
+
+<b><span style="color:#D6DACF">Baldur's Gate 3 — Shadow & Vampire Spawn</span></b><br>
+Astarion, the beloved vampire spawn from <b>Baldur's Gate 3</b>,<br>
+in both his Vampire Spawn and Ascended Vampire forms.
+
+<br><br>
+
+<span style="color:#D6DACF">A character whose charm, story and complexity<br>
+make him truly unforgettable.</span>
+
+<br><br>
+
+<a href="https://baldursgate3.game/">
+  <img src="https://img.shields.io/badge/EXPLORE%20BALDUR'S%20GATE%203-D6DACF?style=for-the-badge&labelColor=917782&color=917782" alt="Baldur's Gate 3">
+</a>
+
+<br><br>
+
+</details>
+
+</div>
+
 
 <p align="center">
 <img width="1500" height="228" alt="test" src="https://github.com/user-attachments/assets/fa38c54a-d66d-4b81-a916-e6311f2c6b9b" />
