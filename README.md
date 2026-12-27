@@ -13,6 +13,7 @@
 <p align="center">
 <img width="1500" height="228" alt="test" src="https://github.com/user-attachments/assets/fa38c54a-d66d-4b81-a916-e6311f2c6b9b" />
 
+
 <table align="center" width="100%" cellpadding="0" cellspacing="0">
 <tr>
 <td width="30%" align="center" valign="middle">
@@ -29,12 +30,13 @@
 <td width="70%" align="center" valign="middle">
 
 <a href="https://hollyoaks.atabook.org/">
-<img src="https://github.com/user-attachments/assets/f8370160-4425-43bf-b031-ad48e43cb530" width="100%" />
+<img src="https://github.com/user-attachments/assets/f8370160-4425-43bf-b031-ad48e43cb530" width="130%" />
 </a>
 
 </td>
 </tr>
 </table>
+
 
 
  
