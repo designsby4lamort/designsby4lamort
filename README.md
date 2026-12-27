@@ -13,14 +13,13 @@
 <p align="center">
 <img width="1500" height="228" alt="test" src="https://github.com/user-attachments/assets/fa38c54a-d66d-4b81-a916-e6311f2c6b9b" />
 
-
 <table align="center" width="100%" cellpadding="0" cellspacing="0">
 <tr>
 <td width="30%" align="center" valign="middle">
 
-<a href="https://guns.lol/simonwalker">
+<a href="https://pronouns.cc/@thepalehighelf">
 <img src="https://github.com/user-attachments/assets/51637069-db13-4c66-9984-aa3a862fbece" width="100%" />
-</a><a href="https://hollyoaks.atabook.org/">
+</a><a href="https://guns.lol/simonwalker">
 <img src="https://github.com/user-attachments/assets/6d375d26-02f4-4a29-8436-6dd8eb5a1e39" width="100%" />
 </a><a href="https://neilnewbon.straw.page/">
 <img src="https://github.com/user-attachments/assets/69aa031c-e8f6-4acc-ac48-0b8a1179f027" width="100%" />
@@ -29,7 +28,9 @@
 </td>
 <td width="70%" align="center" valign="middle">
 
+<a href="https://hollyoaks.atabook.org/">
 <img src="https://github.com/user-attachments/assets/f8370160-4425-43bf-b031-ad48e43cb530" width="100%" />
+</a>
 
 </td>
 </tr>
